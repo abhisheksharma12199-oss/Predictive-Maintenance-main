@@ -43,7 +43,7 @@ An end-to-end predictive maintenance prototype that simulates industrial machine
 
 ## About Me / Developer
 
-- **Name:** Prince Maurya
+- **Name:** Abhishek Sharma
 - **Status:** Student and Aspiring Software Developer
 - **GitHub:** [@itsprincecode](https://github.com/itsprincecode)
 
